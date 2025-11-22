@@ -1,0 +1,14 @@
+.idea
+.env
+venv
+app/__pycache__
+app/core/exceptions/__pycache__/
+app/db/redis/__pycache__
+app/core/config/__pycache__
+app/core/middle_ware/__pycache__
+app/db/postgres/__pycache__/
+app/startup/__pycache__
+app/utils/__pycache__
+app/utils/encoding/__pycache__
+app/routers/__pycache__
+loggers/__pycache__

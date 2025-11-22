@@ -1,0 +1,3 @@
+MAX_TOKENS=5
+BRAND_NAME="token"
+HASING_SECRET_KEY="Atomi_Digital"
